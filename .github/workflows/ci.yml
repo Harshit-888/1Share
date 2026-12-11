@@ -76,7 +76,7 @@ jobs:
           workspaces: rust
 
       - name: Cache Gradle packages
-        uses: gradle/actions/setup-gradle@v4
+        uses: gradle/actions/setup-gradle@v5
 
       - name: Build multi-ABI debug APK
         run: ./gradlew :app:assembleDebug
