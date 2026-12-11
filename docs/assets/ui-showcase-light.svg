@@ -1,0 +1,163 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 580" width="1200" height="580" role="img" aria-label="1Share Material 3 Expressive Light and Dark UI Showcase">
+  <defs>
+    <filter id="phone-shadow-l" x="-15%" y="-10%" width="130%" height="125%">
+      <feDropShadow dx="0" dy="16" stdDeviation="20" flood-color="#1B1930" flood-opacity="0.16"/>
+    </filter>
+    <filter id="chip-shadow-l" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="6" stdDeviation="12" flood-color="#20145F" flood-opacity="0.09"/>
+    </filter>
+  </defs>
+
+  <!-- Outer Showcase Frame (Light Mode GitHub Canvas) -->
+  <rect width="1200" height="580" rx="24" fill="#F7F5FC" stroke="#DFDAE8" stroke-width="1"/>
+  <text x="48" y="48" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="1.2" fill="#5144A9">UI &amp; WORKFLOW PREVIEW</text>
+  <text x="48" y="76" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="800" fill="#1B1930">Adaptive Material 3 Expressive Interface — Rendered in Pure Rust (egui + glow)</text>
+
+  <!-- LEFT PHONE: LIGHT THEME -->
+  <g transform="translate(56, 108)" filter="url(#phone-shadow-l)">
+    <rect x="0" y="0" width="320" height="432" rx="34" fill="#1B1930"/>
+    <rect x="8" y="8" width="304" height="416" rx="28" fill="#FAF8FF"/>
+    <!-- Camera pill -->
+    <circle cx="160" cy="22" r="4" fill="#1B1930" opacity="0.22"/>
+    <text x="160" y="25" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="600" fill="#504B66" opacity="0">.</text>
+
+    <!-- Top App Bar -->
+    <g transform="translate(24, 38)">
+      <rect x="0" y="0" width="32" height="32" rx="10" fill="#E5DEFF"/>
+      <path d="M9 11 H14 L16 13 H23 V21 H9 Z" fill="#5144A9"/>
+      <text x="42" y="22" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="18" font-weight="800" fill="#1B1930">1Share</text>
+      <!-- Settings Gear -->
+      <circle cx="256" cy="16" r="8" fill="none" stroke="#1B1930" stroke-width="1.8" stroke-dasharray="3 2"/>
+      <circle cx="256" cy="16" r="3" fill="none" stroke="#1B1930" stroke-width="1.6"/>
+    </g>
+
+    <!-- Status Card (Ready) -->
+    <g transform="translate(24, 82)">
+      <rect x="0" y="0" width="272" height="72" rx="20" fill="#BCEED6"/>
+      <rect x="14" y="14" width="26" height="26" rx="8" fill="#0D3829" fill-opacity="0.10"/>
+      <path d="M21 27 L25 31 L33 23" fill="none" stroke="#0D3829" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="48" y="32" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="800" fill="#0D3829">Ready to connect</text>
+      <text x="14" y="56" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="11.2" font-weight="400" fill="#0D3829">Paste the address below into Windows File Explorer.</text>
+    </g>
+
+    <!-- Address Card -->
+    <g transform="translate(24, 164)">
+      <rect x="0" y="0" width="272" height="108" rx="18" fill="#F1EDFA"/>
+      <text x="14" y="24" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="700" fill="#1B1930">File Explorer address</text>
+      <rect x="12" y="34" width="248" height="32" rx="10" fill="#E5DFF1"/>
+      <text x="20" y="54" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="600" fill="#1B1930">ftp://narzo.local:2121/</text>
+      <!-- Copy Icon -->
+      <rect x="234" y="42" width="11" height="13" rx="2" fill="none" stroke="#5144A9" stroke-width="1.6"/>
+      <path d="M238 40 H247 V52" fill="none" stroke="#5144A9" stroke-width="1.6" stroke-linecap="round"/>
+      <text x="14" y="84" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="600" fill="#5144A9">View FTP login</text>
+      <text x="14" y="99" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="600" fill="#5144A9">Copy IP · 192.168.43.1</text>
+    </g>
+
+    <!-- Storage Card -->
+    <g transform="translate(24, 282)">
+      <rect x="0" y="0" width="272" height="68" rx="18" fill="#D9EAF5"/>
+      <circle cx="32" cy="34" r="18" fill="#FAF8FF" fill-opacity="0.72"/>
+      <path d="M24 28 H30 L32 30 H40 V39 H24 Z" fill="#142E3A"/>
+      <text x="58" y="23" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="10.5" font-weight="600" fill="#142E3A">Shared storage</text>
+      <text x="58" y="40" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="800" fill="#142E3A">Internal storage</text>
+      <text x="58" y="55" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="10.5" font-weight="400" fill="#142E3A">Read only</text>
+    </g>
+
+    <!-- Primary Action Button -->
+    <g transform="translate(24, 362)">
+      <rect x="0" y="0" width="272" height="44" rx="18" fill="#F9DEDC"/>
+      <text x="136" y="27" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13.5" font-weight="700" fill="#410E0B">×  Stop sharing</text>
+    </g>
+
+    <!-- Label below -->
+    <text x="160" y="454" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12.5" font-weight="700" fill="#504B66">Light Palette (#FAF8FF)</text>
+  </g>
+
+  <!-- CENTER: CONNECTION BRIDGE & WORKFLOW -->
+  <g transform="translate(412, 132)" filter="url(#chip-shadow-l)">
+    <rect x="0" y="0" width="376" height="390" rx="22" fill="#FFFFFF" stroke="#DFDAE8" stroke-width="1"/>
+    <text x="24" y="34" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="800" fill="#1B1930">Zero-Config Connection Flow</text>
+
+    <!-- Step 1 -->
+    <rect x="24" y="54" width="328" height="72" rx="14" fill="#F1EDFA"/>
+    <circle cx="50" cy="90" r="14" fill="#5144A9"/>
+    <text x="50" y="95" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" font-weight="800" fill="#FFFFFF">1</text>
+    <text x="76" y="83" font-family="system-ui, sans-serif" font-size="13.5" font-weight="700" fill="#1B1930">Pick Folder or Full Drive</text>
+    <text x="76" y="103" font-family="system-ui, sans-serif" font-size="11.5" fill="#504B66">SAF Document Tree or openat() Volume root</text>
+
+    <!-- Step 2 -->
+    <rect x="24" y="140" width="328" height="72" rx="14" fill="#D9EAF5"/>
+    <circle cx="50" cy="176" r="14" fill="#142E3A"/>
+    <text x="50" y="181" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" font-weight="800" fill="#FFFFFF">2</text>
+    <text x="76" y="169" font-family="system-ui, sans-serif" font-size="13.5" font-weight="700" fill="#142E3A">Tap Start Sharing</text>
+    <text x="76" y="189" font-family="system-ui, sans-serif" font-size="11.5" fill="#142E3A">mDNS advertises narzo.local + NSEC AAAA fix</text>
+
+    <!-- Step 3 -->
+    <rect x="24" y="226" width="328" height="72" rx="14" fill="#BCEED6"/>
+    <circle cx="50" cy="262" r="14" fill="#0D3829"/>
+    <text x="50" y="267" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" font-weight="800" fill="#FFFFFF">3</text>
+    <text x="76" y="255" font-family="system-ui, sans-serif" font-size="13.5" font-weight="700" fill="#0D3829">Paste in Windows Explorer</text>
+    <text x="76" y="275" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="600" fill="#0D3829">ftp://narzo.local:2121/</text>
+
+    <!-- Bottom Specs Box -->
+    <rect x="24" y="314" width="328" height="54" rx="12" fill="#FAF8FF" stroke="#E5DFF1"/>
+    <text x="188" y="337" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#5144A9">AccessKit Semantics · High-Precision GLSL</text>
+    <text x="188" y="355" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#504B66">14-char CSPRNG Password · Optional Read-Write</text>
+  </g>
+
+  <!-- RIGHT PHONE: DARK THEME -->
+  <g transform="translate(824, 108)" filter="url(#phone-shadow-l)">
+    <rect x="0" y="0" width="320" height="432" rx="34" fill="#0D0B16"/>
+    <rect x="8" y="8" width="304" height="416" rx="28" fill="#141221"/>
+    <circle cx="160" cy="22" r="4" fill="#ECE6FB" opacity="0.22"/>
+
+    <!-- Top App Bar -->
+    <g transform="translate(24, 38)">
+      <rect x="0" y="0" width="32" height="32" rx="10" fill="#3F347D"/>
+      <path d="M9 11 H14 L16 13 H23 V21 H9 Z" fill="#C9BFFF"/>
+      <text x="42" y="22" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="18" font-weight="800" fill="#ECE6FB">1Share</text>
+      <circle cx="256" cy="16" r="8" fill="none" stroke="#ECE6FB" stroke-width="1.8" stroke-dasharray="3 2"/>
+      <circle cx="256" cy="16" r="3" fill="none" stroke="#ECE6FB" stroke-width="1.6"/>
+    </g>
+
+    <!-- Status Card (Waiting / Publishing) -->
+    <g transform="translate(24, 82)">
+      <rect x="0" y="0" width="272" height="72" rx="20" fill="#244D3D"/>
+      <rect x="14" y="14" width="26" height="26" rx="8" fill="#D4F5E3" fill-opacity="0.12"/>
+      <path d="M21 27 L25 31 L33 23" fill="none" stroke="#D4F5E3" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="48" y="32" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="800" fill="#D4F5E3">Ready to connect</text>
+      <text x="14" y="56" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="11.2" font-weight="400" fill="#D4F5E3">Paste the address below into Windows File Explorer.</text>
+    </g>
+
+    <!-- Address Card -->
+    <g transform="translate(24, 164)">
+      <rect x="0" y="0" width="272" height="108" rx="18" fill="#1E1A30"/>
+      <text x="14" y="24" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="700" fill="#ECE6FB">File Explorer address</text>
+      <rect x="12" y="34" width="248" height="32" rx="10" fill="#2D2741"/>
+      <text x="20" y="54" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="600" fill="#ECE6FB">ftp://narzo.local:2121/</text>
+      <rect x="234" y="42" width="11" height="13" rx="2" fill="none" stroke="#C9BFFF" stroke-width="1.6"/>
+      <path d="M238 40 H247 V52" fill="none" stroke="#C9BFFF" stroke-width="1.6" stroke-linecap="round"/>
+      <text x="14" y="84" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="600" fill="#C9BFFF">View FTP login</text>
+      <text x="14" y="99" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="600" fill="#C9BFFF">Copy IP · 192.168.43.1</text>
+    </g>
+
+    <!-- Storage Card -->
+    <g transform="translate(24, 282)">
+      <rect x="0" y="0" width="272" height="68" rx="18" fill="#314957"/>
+      <circle cx="32" cy="34" r="18" fill="#141221" fill-opacity="0.62"/>
+      <path d="M24 28 H30 L32 30 H40 V39 H24 Z" fill="#D5EBF8"/>
+      <text x="58" y="23" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="10.5" font-weight="600" fill="#D5EBF8">Shared storage</text>
+      <text x="58" y="40" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="800" fill="#D5EBF8">Internal storage</text>
+      <text x="58" y="55" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="10.5" font-weight="400" fill="#D5EBF8">Read and write</text>
+    </g>
+
+    <!-- Primary Action Button -->
+    <g transform="translate(24, 362)">
+      <rect x="0" y="0" width="272" height="44" rx="18" fill="#8C1D18"/>
+      <text x="136" y="27" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13.5" font-weight="700" fill="#F9DEDC">×  Stop sharing</text>
+    </g>
+
+    <!-- Label below -->
+    <text x="160" y="454" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12.5" font-weight="700" fill="#504B66">Dark Palette (#141221)</text>
+  </g>
+</svg>

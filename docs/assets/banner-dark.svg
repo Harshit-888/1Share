@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="1Share — Pure-Rust Android FTP Server &amp; Instant LAN Sharing">
+  <defs>
+    <linearGradient id="bg-dark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#141221"/>
+      <stop offset="55%" stop-color="#1E1A30"/>
+      <stop offset="100%" stop-color="#282144"/>
+    </linearGradient>
+    <radialGradient id="glow-dark-a" cx="0.16" cy="0.45" r="0.38">
+      <stop offset="0%" stop-color="#C9BFFF" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#C9BFFF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow-dark-b" cx="0.86" cy="0.35" r="0.36">
+      <stop offset="0%" stop-color="#244D3D" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#244D3D" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="icon-ring-dark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#6B5CE0"/>
+      <stop offset="100%" stop-color="#4A3D9E"/>
+    </linearGradient>
+    <filter id="card-shadow-dark" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="12" stdDeviation="18" flood-color="#06050B" flood-opacity="0.50"/>
+    </filter>
+  </defs>
+
+  <!-- Canvas -->
+  <rect width="1200" height="320" rx="24" fill="url(#bg-dark)"/>
+  <rect width="1200" height="320" rx="24" fill="url(#glow-dark-a)"/>
+  <rect width="1200" height="320" rx="24" fill="url(#glow-dark-b)"/>
+  <rect x="0.5" y="0.5" width="1199" height="319" rx="23.5" fill="none" stroke="#49425B" stroke-width="1"/>
+
+  <!-- Subtle dot grid accent -->
+  <g fill="#C9BFFF" opacity="0.12">
+    <circle cx="720" cy="44" r="2"/><circle cx="748" cy="44" r="2"/><circle cx="776" cy="44" r="2"/><circle cx="804" cy="44" r="2"/>
+    <circle cx="720" cy="72" r="2"/><circle cx="748" cy="72" r="2"/><circle cx="776" cy="72" r="2"/><circle cx="804" cy="72" r="2"/>
+    <circle cx="720" cy="248" r="2"/><circle cx="748" cy="248" r="2"/><circle cx="776" cy="248" r="2"/><circle cx="804" cy="248" r="2"/>
+    <circle cx="720" cy="276" r="2"/><circle cx="748" cy="276" r="2"/><circle cx="776" cy="276" r="2"/><circle cx="804" cy="276" r="2"/>
+  </g>
+
+  <!-- 1Share App Mark -->
+  <g transform="translate(56, 62)" filter="url(#card-shadow-dark)">
+    <rect x="0" y="0" width="108" height="108" rx="28" fill="#3F347D"/>
+    <circle cx="54" cy="54" r="42" fill="url(#icon-ring-dark)"/>
+    <g transform="translate(22.5, 22.5) scale(1.97)">
+      <path fill="#EAE2FF" d="M7,6H11Q15,6 15,9H25Q29,9 29,13V22Q29,26 25,26H7Q3,26 3,22V10Q3,6 7,6Z"/>
+      <path fill="none" stroke="#3E2E88" stroke-width="1.55" stroke-linecap="round" d="M11.3,17A6.5,6.5 0,0 1,20.7 17M13.3,18.9A3.8,3.8 0,0 1,18.7 18.9"/>
+      <path fill="#3E2E88" d="M16,20.5A1,1 0,1 1,16 22.5A1,1 0,1 1,16 20.5"/>
+    </g>
+  </g>
+
+  <!-- Title & Tagline -->
+  <text x="190" y="106" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="52" font-weight="800" letter-spacing="-1.2" fill="#ECE6FB">1Share</text>
+  <rect x="378" y="74" width="194" height="28" rx="14" fill="#3F347D"/>
+  <text x="475" y="93" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#ECE5FF">PURE-RUST ANDROID FTP</text>
+
+  <text x="190" y="144" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="20" font-weight="600" fill="#ECE6FB">Zero-copy LAN &amp; hotspot file sharing for Windows File Explorer.</text>
+  <text x="190" y="172" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#CEC5E3">Native egui + OpenGL ES UI · Tokio + sendfile(2) core · Instant RFC 6762 mDNS</text>
+
+  <!-- Feature Pills -->
+  <g transform="translate(56, 224)" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">
+    <rect x="0" y="0" width="154" height="34" rx="17" fill="#241F36" stroke="#49425B"/>
+    <circle cx="18" cy="17" r="4.5" fill="#C9BFFF"/>
+    <text x="31" y="21.5" fill="#ECE6FB">egui + OpenGL ES</text>
+
+    <rect x="166" y="0" width="166" height="34" rx="17" fill="#241F36" stroke="#49425B"/>
+    <circle cx="184" cy="17" r="4.5" fill="#7CE3B5"/>
+    <text x="197" y="21.5" fill="#ECE6FB">sendfile(2) Zero-Copy</text>
+
+    <rect x="344" y="0" width="156" height="34" rx="17" fill="#241F36" stroke="#49425B"/>
+    <circle cx="362" cy="17" r="4.5" fill="#C9BFFF"/>
+    <text x="375" y="21.5" fill="#ECE6FB">narzo.local mDNS</text>
+
+    <rect x="512" y="0" width="166" height="34" rx="17" fill="#241F36" stroke="#49425B"/>
+    <circle cx="530" cy="17" r="4.5" fill="#89C9F0"/>
+    <text x="543" y="21.5" fill="#ECE6FB">16 KiB Page-Aligned</text>
+  </g>
+
+  <!-- Right Live Connection Preview Card -->
+  <g transform="translate(768, 42)" filter="url(#card-shadow-dark)">
+    <rect x="0" y="0" width="376" height="236" rx="22" fill="#1E1A30" stroke="#49425B" stroke-width="1"/>
+
+    <!-- Status Pill -->
+    <rect x="18" y="18" width="340" height="64" rx="16" fill="#244D3D"/>
+    <rect x="30" y="34" width="32" height="32" rx="10" fill="#D4F5E3" fill-opacity="0.12"/>
+    <path d="M39 50 L44 55 L53 45" fill="none" stroke="#D4F5E3" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="74" y="47" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#D4F5E3">Ready to connect</text>
+    <text x="74" y="66" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#D4F5E3" opacity="0.88">Instant Wi-Fi &amp; SoftAP discovery</text>
+
+    <!-- Address Row -->
+    <rect x="18" y="94" width="340" height="72" rx="16" fill="#241F36"/>
+    <text x="32" y="116" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#CEC5E3">FILE EXPLORER ADDRESS</text>
+    <rect x="30" y="124" width="316" height="32" rx="10" fill="#2D2741"/>
+    <text x="42" y="145" font-family="ui-monospace, 'Cascadia Code', 'JetBrains Mono', Consolas, monospace" font-size="13.5" font-weight="600" fill="#ECE6FB">ftp://narzo.local:2121/</text>
+
+    <!-- Bottom Chips -->
+    <rect x="18" y="178" width="164" height="40" rx="14" fill="#314957"/>
+    <text x="100" y="203" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#D5EBF8">SAF &amp; Volume I/O</text>
+
+    <rect x="194" y="178" width="164" height="40" rx="14" fill="#C9BFFF"/>
+    <text x="276" y="203" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#302370">TCP_NODELAY · :2121</text>
+  </g>
+</svg>

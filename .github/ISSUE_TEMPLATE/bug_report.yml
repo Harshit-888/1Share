@@ -1,0 +1,75 @@
+name: Bug report
+description: Report a crash, connection stall, mDNS resolution issue, or storage bug in 1Share
+title: "[Bug]: "
+labels: ["bug", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report a bug! Please avoid posting private passwords or sensitive directory names. If this is a security vulnerability, use GitHub's **Report a vulnerability** button under the **Security** tab instead.
+
+  - type: textarea
+    id: summary
+    attributes:
+      label: What happened?
+      description: Describe the issue clearly and concisely.
+      placeholder: e.g., Windows File Explorer hangs when opening ftp://narzo.local:2121/ after toggling hotspot.
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Minimal steps to reproduce the behavior.
+      placeholder: |
+        1. Select Internal storage / SAF folder
+        2. Enable mobile hotspot and tap Start sharing
+        3. Open ftp://narzo.local:2121/ in Windows 11 File Explorer
+        4. Observe error or stall
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected vs. actual behavior
+    validations:
+      required: true
+
+  - type: dropdown
+    id: storage_mode
+    attributes:
+      label: Storage mode
+      options:
+        - SAF folder (Choose a folder)
+        - Whole volume (Internal storage / SD card via All files access)
+        - Both / Not sure
+    validations:
+      required: true
+
+  - type: dropdown
+    id: network_mode
+    attributes:
+      label: Network connection
+      options:
+        - Phone mobile hotspot (SoftAP)
+        - Shared Wi-Fi network
+        - Switching between Wi-Fi and hotspot
+    validations:
+      required: true
+
+  - type: input
+    id: environment
+    attributes:
+      label: Device, Android version & FTP client
+      placeholder: "e.g., Android 16, Pixel / Realme, Windows 11 File Explorer (24H2)"
+    validations:
+      required: true
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Relevant logcat output or FTP client transcript
+      description: Optional `adb logcat -s NarzoShare` logs or screenshots.
+      render: shell

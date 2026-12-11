@@ -2,7 +2,11 @@
 name = "narzo_share"
 version = "2.0.0"
 edition = "2021"
+license = "MIT"
+readme = "../README.md"
 description = "High-performance pure-Rust FTP sharing server and egui UI for Android"
+keywords = ["android", "ftp", "mdns", "egui", "sendfile"]
+categories = ["network-programming", "os::android-apis"]
 
 [lib]
 name = "narzo_share"

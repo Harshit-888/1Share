@@ -1,0 +1,35 @@
+name: Feature request
+description: Suggest an improvement, new capability, or protocol enhancement for 1Share
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem statement
+      description: What limitation or workflow friction are you trying to solve?
+      placeholder: e.g., When sharing over multiple devices, I'd like to customize the mDNS hostname.
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+      description: Describe how you envision this working in the UI, FTP server, or Android shell.
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      description: Optional workarounds or alternative designs.
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Project alignment
+      options:
+        - label: I checked existing issues and docs/ARCHITECTURE.md to ensure this fits 1Share's minimal footprint.
+        - label: I would be interested in submitting a PR for this feature.

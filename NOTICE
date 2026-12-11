@@ -1,0 +1,27 @@
+1Share Third-Party Notices & Attributions
+============================================
+
+1Share is licensed under the MIT License (see LICENSE).
+The repository also includes third-party fonts and patched vendored Rust crates
+under their respective upstream licenses:
+
+1. Google Roboto Fonts (`rust/assets/fonts/`)
+   - Files: `Roboto-Regular.ttf`, `Roboto-Medium.ttf`, `Roboto-Bold.ttf`
+   - Copyright 2015 Google Inc. All Rights Reserved.
+   - License: Apache License, Version 2.0
+   - Full notice & license: `rust/assets/fonts/NOTICE`, `rust/assets/fonts/LICENSE`
+
+2. egui_glow 0.31.1 (`rust/vendor/egui_glow-0.31.1/`)
+   - Copyright (c) 2018-2021 Emil Ernerfeldt and contributors
+   - License: Dual-licensed under MIT OR Apache-2.0
+   - Local patch: Enables `precision highp float` in `src/shader/fragment.glsl`
+     for Android OpenGL ES rendering.
+   - Full license files: `rust/vendor/egui_glow-0.31.1/LICENSE-MIT`,
+     `rust/vendor/egui_glow-0.31.1/LICENSE-APACHE`
+
+3. winit 0.30.13 (`rust/vendor/winit-0.30.13/`)
+   - Copyright (c) winit contributors
+   - License: Apache License, Version 2.0
+   - Local patch: Allows Android `NativeActivity` event-loop recreation across
+     activity lifecycle restarts.
+   - Full license file: `rust/vendor/winit-0.30.13/LICENSE`
