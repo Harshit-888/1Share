@@ -16,7 +16,7 @@ import java.util.Properties
 import javax.inject.Inject
 
 plugins {
-    id("com.android.application") version "9.4.1"
+    id("com.android.application") version "9.5.3"
 }
 
 abstract class CargoNdkTask : DefaultTask() {
