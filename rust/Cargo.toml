@@ -13,7 +13,7 @@ name = "narzo_share"
 crate-type = ["cdylib", "rlib"]
 
 [dependencies]
-egui = { version = "0.31.1", default-features = false, features = ["default_fonts", "accesskit"] }
+egui = { version = "0.33.3", default-features = false, features = ["default_fonts", "accesskit"] }
 tokio = { version = "1.44", features = ["rt-multi-thread", "net", "io-util", "time", "sync", "macros"] }
 socket2 = { version = "0.5", features = ["all"] }
 getrandom = "0.2"
