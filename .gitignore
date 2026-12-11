@@ -1,0 +1,17 @@
+.gradle/
+.kotlin/
+.idea/
+local.properties
+**/build/
+rust/target/
+*.iml
+
+# Local signing material and generated packages
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.apk
+*.aab
+.env
+.env.*
