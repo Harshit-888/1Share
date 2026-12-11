@@ -24,7 +24,7 @@ jni = "0.21.1"
 libc = "0.2"
 
 [target.'cfg(target_os = "android")'.dependencies]
-eframe = { version = "0.31.1", default-features = false, features = ["glow", "default_fonts", "accesskit", "android-native-activity"] }
+eframe = { version = "0.38.0", default-features = false, features = ["glow", "default_fonts", "accesskit", "android-native-activity"] }
 winit = { version = "0.30", default-features = false }
 android_logger = "0.14"
 
