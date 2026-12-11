@@ -18,7 +18,7 @@ tokio = { version = "1.44", features = ["rt-multi-thread", "net", "io-util", "ti
 socket2 = { version = "0.5", features = ["all"] }
 getrandom = "0.2"
 log = "0.4"
-jni = "0.21.1"
+jni = "0.22.4"
 
 [target.'cfg(unix)'.dependencies]
 libc = "0.2"
